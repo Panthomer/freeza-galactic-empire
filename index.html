@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freeza's Galactic Empire — v13.0 (Nave-Mãe Móvel, 7 Universos & Dominação)</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/topbar_styles.css">
+</head>
+<body>
+
+  <!-- TELA DE ENTRADA / COMANDO -->
+  <div id="login" class="login-screen">
+    <div class="login-box">
+      <div class="ogx-login-badge">INTERFACE DE COMANDO IMPERIAL · V13.0</div>
+      <h1>FREEZA'S <span>GALACTIC EMPIRE</span></h1>
+      <p class="muted">Assuma o posto de Líder Supremo (abaixo apenas de Freeza). Gerencie sua base, o Quartel Imperial, espionagem, campanhas e operações.</p>
+
+      <div class="form-group">
+        <label>Nome do Líder Supremo</label>
+        <input id="username" maxlength="22" placeholder="Ex.: Comandante Zarbon">
+      </div>
+
+      <div class="form-group">
+        <label>Raça do Líder Supremo</label>
+        <select id="commanderRace">
+          <option value="saiyan">Saiyajin (Força de combate e Ki elevados)</option>
+          <option value="changeling">Arcosiano / Clã Freeza (Poder supremo e Ki letal)</option>
+          <option value="zarbonian">Zarboniano (Agilidade, precisão e técnica)</option>
+          <option value="dodoria">Alien de Dodoria (Resistência e força bruta)</option>
+          <option value="brench">Brench-seijin / Forças Ginyu (Velocidade extrema)</option>
+          <option value="namekian">Namekuseijin Guerreiro (Vitalidade e regeneração)</option>
+          <option value="appule">Raça de Appule / Soldado Galáctico (Equilibrado)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Velocidade do Universo (Estilo OGame)</label>
+        <div id="universeSpeedSelector" class="ogx-speed-selector" role="group" aria-label="Velocidade do Universo">
+          <button type="button" class="ogx-speed-btn active" data-speed="1" onclick="selectLoginUniverseSpeed(1)">1x</button>
+          <button type="button" class="ogx-speed-btn" data-speed="2" onclick="selectLoginUniverseSpeed(2)">2x</button>
+          <button type="button" class="ogx-speed-btn" data-speed="4" onclick="selectLoginUniverseSpeed(4)">4x</button>
+          <button type="button" class="ogx-speed-btn" data-speed="8" onclick="selectLoginUniverseSpeed(8)">8x</button>
+          <button type="button" class="ogx-speed-btn" data-speed="16" onclick="selectLoginUniverseSpeed(16)">16x</button>
+        </div>
+        <div class="ogx-speed-hint" id="universeSpeedHint">Velocidade 1x: produção de recursos e tempos de construção/pesquisa/frota normais.</div>
+      </div>
+
+      <div class="form-group">
+        <label>Senha local</label>
+        <input id="password" type="password" placeholder="Digite sua senha">
+      </div>
+
+      <div style="margin:8px 0;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+        <span id="mpLoginStatusBadge" class="tag gold">🛰️ Universo Compartilhado (Pronto p/ Firebase)</span>
+        <button type="button" class="small" onclick="toggleMpServerConfigBox()">⚙️ Configurar Servidor Online</button>
+      </div>
+
+      <div id="mpServerConfigBox" style="display:none;padding:10px;margin-bottom:10px;border:1px solid rgba(168,85,247,0.4);border-radius:8px;background:rgba(15,23,42,0.85)">
+        <label class="small" style="display:block;margin-bottom:4px">URL do Firebase Realtime Database (Gratuito · Multi-dispositivo)</label>
+        <div style="display:flex;gap:6px">
+          <input id="mpFirebaseUrlInput" placeholder="https://seu-projeto-default-rtdb.firebaseio.com" style="flex:1" onchange="setConfiguredFirebaseUrl(this.value)">
+          <button type="button" class="small primary" onclick="setConfiguredFirebaseUrl(document.getElementById('mpFirebaseUrlInput').value);toast('🌐 URL Firebase salva!')">Salvar</button>
+        </div>
+        <div class="small muted" style="margin-top:4px">Com a URL salva, todos os jogadores conectados a este banco veem as Naves-Mães e Colônias uns dos outros na Galáxia em tempo real.</div>
+      </div>
+
+      <button class="primary full-btn" onclick="login()">Iniciar Sessão Multiplayer · v13.0</button>
+      <div class="login-foot">Sistema de Comando Imperial · Multiplayer Persistente · Login Simples</div>
+    </div>
+  </div>
+
+  <!-- APLICAÇÃO PRINCIPAL V7.7 -->
+  <div id="app" style="display:none">
+    <div id="ogx-shell">
+
+      <!-- BARRA SUPERIOR DE RECURSOS (ESTILO FREEZA'S GALACTIC EMPIRE) -->
+      <header id="ogx-topbar"></header>
+      <input type="file" id="backupFile" accept="application/json,.json" hidden onchange="importBackupFile(event)">
+
+      <!-- CORPO EM 3 COLUNAS -->
+      <div id="ogx-layout">
+
+        <aside id="left-menu">
+          <div class="ogx-brand-box">
+            <div class="ogx-brand-title">FREEZA EMPIRE</div>
+            <div class="ogx-brand-sub">Operações Imperiais v13.0</div>
+          </div>
+
+          <button class="nav active" data-page="dashboard" onclick="showPage('dashboard')">
+            <span class="nav-ico">⌂</span>
+            <span class="nav-txt">Visão Geral</span>
+          </button>
+
+          <button id="nav-resources" class="nav" data-page="base" onclick="showPage('base')">
+            <span class="nav-ico">⛏</span>
+            <span class="nav-txt">Recursos</span>
+          </button>
+
+          <button class="nav" data-page="facilities" onclick="showPage('facilities')">
+            <span class="nav-ico">🏭</span>
+            <span class="nav-txt">Instalações</span>
+          </button>
+
+          <button class="nav" data-page="research" onclick="showPage('research')">
+            <span class="nav-ico">⌬</span>
+            <span class="nav-txt">Pesquisa</span>
+          </button>
+
+          <button class="nav" data-page="barracks" onclick="showPage('barracks')">
+            <span class="nav-ico">♜</span>
+            <span class="nav-txt">Quartel</span>
+          </button>
+
+          <button class="nav" data-page="army" onclick="showPage('army')">
+            <span class="nav-ico">♛</span>
+            <span class="nav-txt">Alto Comando</span>
+          </button>
+
+          <button class="nav" data-page="galaxy" onclick="showPage('galaxy')">
+            <span class="nav-ico">✧</span>
+            <span class="nav-txt">Galáxia</span>
+          </button>
+
+          <button class="nav" data-page="expeditions" onclick="showPage('expeditions')">
+            <span class="nav-ico">⚔</span>
+            <span class="nav-txt">Operações</span>
+          </button>
+
+
+
+          <button class="nav" data-page="market" onclick="showPage('market')">
+            <span class="nav-ico">◈</span>
+            <span class="nav-txt">Mercado</span>
+          </button>
+<button class="nav" data-page="directives" onclick="showPage('directives')">
+            <span class="nav-ico">✦</span>
+            <span class="nav-txt">Diretivas</span>
+          </button>
+        </aside>
+
+        <main id="center-content">
+          <div id="content"></div>
+        </main>
+
+        <aside id="right-planets">
+          <div class="planets-header">
+            <span>MUNDOS</span>
+            <span id="right-planet-count" class="ogx-count-badge">1</span>
+          </div>
+          <div id="right-planet-list"></div>
+        </aside>
+
+      </div>
+    </div>
+  </div>
+
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast" style="display:none"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/systems.js"></script>
+  <script src="js/wiki.js"></script>
+  <script src="js/multiplayer.js"></script>
+  <script src="js/backup.js"></script>
+</body>
+</html>

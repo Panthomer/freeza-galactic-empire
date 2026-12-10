@@ -1,0 +1,394 @@
+/* === TOP BAR (FREEZA'S GALACTIC EMPIRE) === */
+#ogx-topbar {
+  display: grid;
+  grid-template-columns: 126px 282px 148px 214px 1fr;
+  align-items: stretch;
+  gap: 8px;
+  height: 118px;
+  padding: 7px 10px;
+  margin-bottom: 10px;
+  background:
+    radial-gradient(ellipse at 52% 35%, rgba(168, 85, 247, 0.42), rgba(88, 28, 135, 0.18) 52%, transparent 78%),
+    radial-gradient(circle at 96% 92%, rgba(192, 132, 252, 0.35), transparent 36%),
+    linear-gradient(90deg, #1b0734 0%, #0b0718 46%, #140928 78%, #1d0c38 100%);
+  border: 1.5px solid rgba(168, 85, 247, 0.65);
+  border-radius: 10px;
+  box-shadow:
+    0 12px 32px rgba(0, 0, 0, 0.85),
+    inset 0 1px 0 rgba(233, 213, 255, 0.22),
+    inset 0 -1px 0 rgba(126, 34, 206, 0.45);
+  position: relative;
+  overflow: hidden;
+}
+
+/* 1. Retrato do Imperador Freeza à Esquerda */
+.fge-hero-left {
+  position: relative;
+  margin: -7px 0 -7px -10px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  overflow: hidden;
+  border-right: 1px solid rgba(168, 85, 247, 0.3);
+}
+
+.fge-hero-left svg {
+  width: 132px;
+  height: 124px;
+  display: block;
+  filter: drop-shadow(4px 0 14px rgba(168, 85, 247, 0.75));
+}
+
+/* 2. Painel de Recursos (Barra Superior Compacta + Grade 2x2 Chanfrada) */
+.fge-res-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 5px;
+  min-width: 0;
+  z-index: 2;
+}
+
+.fge-res-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 12px;
+  background: linear-gradient(180deg, rgba(18, 12, 34, 0.92) 0%, rgba(8, 6, 18, 0.96) 100%);
+  border: 1.5px solid rgba(147, 51, 234, 0.6);
+  box-shadow: inset 0 0 0 1px rgba(216, 180, 254, 0.14), 0 4px 12px rgba(0, 0, 0, 0.7);
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.fge-res-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.fge-res-ico {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border-radius: 4px;
+  overflow: hidden;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.8));
+}
+
+.fge-res-ico svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.fge-res-data {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+  min-width: 0;
+}
+
+.fge-res-data small {
+  font-size: 10px;
+  font-weight: 600;
+  color: #cbd5e1;
+}
+
+.fge-res-data strong {
+  font-size: 11.5px;
+  font-weight: 800;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fge-res-data strong.c-energy {
+  color: #facc15;
+}
+
+/* 3. Brasão Imperial Central */
+.fge-center-crest {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 2px;
+  z-index: 2;
+}
+
+.fge-crest-shield {
+  width: 56px;
+  height: 62px;
+  filter: drop-shadow(0 0 12px rgba(168, 85, 247, 0.9));
+}
+
+.fge-crest-shield svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.fge-crest-title {
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.7px;
+  color: #ffffff;
+  text-shadow:
+    0 2px 0 #090d16,
+    0 0 12px rgba(192, 132, 252, 0.95);
+  line-height: 1.05;
+  margin-top: -8px;
+}
+
+.fge-crest-title span {
+  display: block;
+  font-size: 9px;
+  font-weight: 800;
+  color: #e9d5ff;
+  letter-spacing: 0.9px;
+  margin-top: 1px;
+}
+
+/* 4. Coluna Comandante + Zeni Imperial */
+.fge-player-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 5px;
+  z-index: 2;
+}
+
+.fge-player-box {
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(180deg, rgba(24, 16, 44, 0.94) 0%, rgba(10, 8, 22, 0.96) 100%);
+  border: 1.5px solid rgba(147, 51, 234, 0.65);
+  box-shadow: inset 0 0 0 1px rgba(216, 180, 254, 0.14);
+  border-radius: 8px;
+  padding: 4px 8px 4px 10px;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.fge-player-box:hover {
+  border-color: #facc15;
+}
+
+.fge-player-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  line-height: 1.2;
+  min-width: 0;
+}
+
+.fge-player-name {
+  font-size: 12px;
+  font-weight: 800;
+  color: #facc15;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.fge-player-pts {
+  font-size: 11.5px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-top: 2px;
+}
+
+.fge-player-pts span {
+  color: #facc15;
+}
+
+.fge-mini-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  border: 1.5px solid rgba(192, 132, 252, 0.7);
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.75);
+}
+
+.fge-mini-avatar svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.fge-dm-box {
+  height: 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(180deg, rgba(24, 16, 44, 0.94) 0%, rgba(10, 8, 22, 0.96) 100%);
+  border: 1.5px solid rgba(147, 51, 234, 0.65);
+  box-shadow: inset 0 0 0 1px rgba(216, 180, 254, 0.14);
+  border-radius: 8px;
+  padding: 4px 10px;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.fge-dm-box:hover {
+  border-color: #c084fc;
+}
+
+.fge-dm-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  line-height: 1.2;
+}
+
+.fge-dm-meta small {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #e2e8f0;
+}
+
+.fge-dm-meta strong {
+  font-size: 12px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.fge-dm-gem {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 8px rgba(168, 85, 247, 0.9));
+}
+
+.fge-dm-gem svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* 5. Coluna Direita: Data/Hora + Ícones de Sistema + Botão Wiki */
+.fge-right-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 5px;
+  z-index: 2;
+}
+
+.fge-sys-row {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.ogx-clock {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, rgba(24, 16, 44, 0.94) 0%, rgba(10, 8, 22, 0.96) 100%);
+  border: 1.5px solid rgba(147, 51, 234, 0.6);
+  border-radius: 8px;
+  padding: 0 10px;
+  font-family: 'Segoe UI', Consolas, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #f8fafc;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.fge-sys-btns {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.fge-sys-btns button {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(18, 12, 34, 0.85);
+  border: 1px solid rgba(168, 85, 247, 0.45);
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.14s;
+}
+
+.fge-sys-btns button:hover {
+  background: rgba(126, 34, 206, 0.55);
+  border-color: #facc15;
+  transform: translateY(-1px);
+}
+
+.fge-wiki-btn {
+  width: 100%;
+  height: 48px;
+  background: linear-gradient(180deg, rgba(30, 18, 56, 0.94) 0%, rgba(12, 9, 26, 0.96) 100%);
+  border: 1.5px solid rgba(147, 51, 234, 0.65);
+  box-shadow: inset 0 0 0 1px rgba(216, 180, 254, 0.14);
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.fge-wiki-btn:hover {
+  border-color: #facc15;
+  background: linear-gradient(180deg, rgba(88, 28, 135, 0.85) 0%, rgba(24, 14, 48, 0.95) 100%);
+}
+
+@media (max-width: 1020px) {
+  #ogx-topbar {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  .fge-hero-left {
+    display: none;
+  }
+}
+
+
+/* Polimento da barra superior v10.28 */
+#ogx-topbar {
+  backdrop-filter: blur(6px);
+}
+
+.fge-res-item {
+  padding: 2px 4px;
+  border-radius: 4px;
+  transition: background 0.15s ease;
+}
+
+.fge-res-item:hover {
+  background: rgba(168, 85, 247, 0.14);
+}
