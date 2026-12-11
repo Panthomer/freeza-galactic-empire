@@ -1,5 +1,5 @@
 /*
- * FREEZA'S GALACTIC EMPIRE — Dados e definições (v12.5 Câmara de Treino DBZ — Estilo Gladiatus)
+ * FREEZA'S GALACTIC EMPIRE — Dados e definições (v13.5 Câmara de Treino DBZ — Estilo Gladiatus)
  */
 const KEY = 'fge_save_v7_7';
 const OLD_KEYS = ['fge_save_v6', 'fge_save_v5', 'fge_save_v4', 'fge_save_v3', 'fge_save_v2', 'fge_save_v1'];

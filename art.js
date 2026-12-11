@@ -221,115 +221,135 @@ const UNIT_ART_SVGS = {
 
   // === RECURSOS ===
   metal: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-    <rect width="110" height="110" fill="#131c2e"/>
-    <!-- Liga Katchin -->
-    <polygon points="16,80 30,52 56,52 44,80" fill="#cbd5e1" stroke="#090d16" stroke-width="2.5"/>
-    <polygon points="48,80 62,52 88,52 76,80" fill="#94a3b8" stroke="#090d16" stroke-width="2.5"/>
-    <polygon points="32,56 46,28 72,28 60,56" fill="#f8fafc" stroke="#090d16" stroke-width="2.5"/>
-    <polygon points="46,28 72,28 66,38 40,38" fill="#38bdf8"/>
-    <path d="M78 22 L82 32 L92 36 L82 40 L78 50 L74 40 L64 36 L74 32 Z" fill="#fef08a" stroke="#090d16" stroke-width="1.5"/>
+    <defs>
+      <radialGradient id="bgMet135" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#2e1a47"/><stop offset="100%" stop-color="#0b0f1d"/></radialGradient>
+      <linearGradient id="katchinFace135" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f1f5f9"/><stop offset="50%" stop-color="#94a3b8"/><stop offset="100%" stop-color="#475569"/></linearGradient>
+    </defs>
+    <rect width="110" height="110" fill="url(#bgMet135)"/>
+    <path d="M16 74 L32 62 L44 76 M68 72 L84 58 L94 74" stroke="#c084fc" stroke-width="2.5" fill="none" opacity="0.85"/>
+    <polygon points="18,84 26,48 52,42 58,78 36,88" fill="url(#katchinFace135)" stroke="#090d16" stroke-width="2.6"/>
+    <polygon points="48,84 56,36 86,42 92,78 72,88" fill="#64748b" stroke="#090d16" stroke-width="2.6"/>
+    <polygon points="34,54 54,22 78,32 66,62 42,64" fill="#e2e8f0" stroke="#090d16" stroke-width="2.6"/>
+    <polygon points="44,44 50,30 56,44 50,52" fill="#a855f7" stroke="#090d16" stroke-width="1.8"/>
+    <polygon points="66,54 73,42 78,56 71,63" fill="#c084fc" stroke="#090d16" stroke-width="1.8"/>
+    <path d="M82 22 L85 29 L92 32 L85 35 L82 42 L79 35 L72 32 L79 29 Z" fill="#fef08a"/>
   </svg>`,
 
   crystal: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-    <rect width="110" height="110" fill="#0b192c"/>
-    <!-- Cristais de Energia Scouter -->
-    <polygon points="55,14 74,44 66,88 44,88 36,44" fill="#22d3ee" stroke="#090d16" stroke-width="2.5"/>
-    <polygon points="55,14 55,88 44,88 36,44" fill="#67e8f9"/>
-    <polygon points="28,44 42,56 38,88 22,88" fill="#0284c7" stroke="#090d16" stroke-width="2.5"/>
-    <polygon points="82,44 88,88 72,88 68,56" fill="#38bdf8" stroke="#090d16" stroke-width="2.5"/>
-    <path d="M55 24 L49 48 L59 54 L51 78" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+    <defs>
+      <radialGradient id="bgCry135" cx="50%" cy="45%" r="65%"><stop offset="0%" stop-color="#4c1d95"/><stop offset="100%" stop-color="#090d1a"/></radialGradient>
+      <linearGradient id="kiShard135" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f5d0fe"/><stop offset="45%" stop-color="#c084fc"/><stop offset="100%" stop-color="#6b21a8"/></linearGradient>
+    </defs>
+    <rect width="110" height="110" fill="url(#bgCry135)"/>
+    <circle cx="55" cy="54" r="36" fill="#d946ef" opacity="0.22"/>
+    <polygon points="24,84 18,46 34,36 44,84" fill="#7e22ce" stroke="#090d16" stroke-width="2.4"/>
+    <polygon points="86,84 92,44 76,34 66,84" fill="#9333ea" stroke="#090d16" stroke-width="2.4"/>
+    <polygon points="36,88 32,38 55,14 78,38 74,88" fill="url(#kiShard135)" stroke="#090d16" stroke-width="2.6"/>
+    <polygon points="55,14 55,88 36,88 32,38" fill="#f3e8ff" opacity="0.45"/>
+    <polyline points="20,28 32,34 26,42" fill="none" stroke="#f0abfc" stroke-width="2" stroke-linecap="round"/>
+    <polyline points="88,24 78,32 86,38" fill="none" stroke="#f0abfc" stroke-width="2" stroke-linecap="round"/>
   </svg>`,
 
   fuel: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-    <rect width="110" height="110" fill="#181226"/>
-    <!-- Cápsula de Plasma Líquido -->
-    <rect x="32" y="26" width="46" height="60" rx="10" fill="#e2e8f0" stroke="#090d16" stroke-width="2.8"/>
-    <rect x="38" y="40" width="34" height="36" rx="5" fill="#10b981" stroke="#090d16" stroke-width="2"/>
-    <path d="M55 44 C63 54 65 62 55 72 C45 62 47 54 55 44 Z" fill="#fef08a"/>
-    <rect x="42" y="18" width="26" height="10" rx="3" fill="#f59e0b" stroke="#090d16" stroke-width="2.2"/>
+    <defs>
+      <radialGradient id="bgFuel135" cx="50%" cy="50%" r="65%"><stop offset="0%" stop-color="#0e3a53"/><stop offset="100%" stop-color="#080c18"/></radialGradient>
+      <linearGradient id="plasmaCore135" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#67e8f9"/><stop offset="50%" stop-color="#06b6d4"/><stop offset="100%" stop-color="#0284c7"/></linearGradient>
+    </defs>
+    <rect width="110" height="110" fill="url(#bgFuel135)"/>
+    <rect x="30" y="16" width="50" height="78" rx="10" fill="#334155" stroke="#090d16" stroke-width="2.8"/>
+    <rect x="36" y="28" width="38" height="54" rx="6" fill="url(#plasmaCore135)" stroke="#090d16" stroke-width="2.2"/>
+    <ellipse cx="55" cy="55" rx="12" ry="18" fill="#cffafe" opacity="0.65"/>
+    <circle cx="46" cy="42" r="3" fill="#ffffff"/><circle cx="63" cy="64" r="3.5" fill="#ffffff"/>
+    <rect x="26" y="14" width="58" height="12" rx="4" fill="#94a3b8" stroke="#090d16" stroke-width="2.4"/>
+    <rect x="26" y="84" width="58" height="12" rx="4" fill="#94a3b8" stroke="#090d16" stroke-width="2.4"/>
+    <line x1="30" y1="55" x2="80" y2="55" stroke="#090d16" stroke-width="3"/>
   </svg>`,
 
   fusion: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-    <rect width="110" height="110" fill="#12182b"/>
-    <circle cx="55" cy="55" r="33" fill="#1e293b" stroke="#f97316" stroke-width="3"/>
-    <circle cx="55" cy="55" r="22" fill="#ea580c" stroke="#fef08a" stroke-width="2.5"/>
-    <circle cx="55" cy="55" r="10" fill="#fff7ed"/>
-    <rect x="20" y="84" width="70" height="10" rx="3" fill="#334155" stroke="#090d16" stroke-width="2"/>
+    <rect width="110" height="110" fill="#1a0d2e"/>
+    <ellipse cx="55" cy="55" rx="42" ry="18" transform="rotate(-22 55 55)" fill="none" stroke="#c084fc" stroke-width="3"/>
+    <ellipse cx="55" cy="55" rx="42" ry="18" transform="rotate(22 55 55)" fill="none" stroke="#38bdf8" stroke-width="3"/>
+    <circle cx="55" cy="55" r="22" fill="#9333ea" stroke="#090d16" stroke-width="2.6"/>
+    <circle cx="55" cy="55" r="13" fill="#f0abfc"/>
+    <circle cx="55" cy="55" r="6" fill="#ffffff"/>
   </svg>`,
   metal_storage: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-    <rect width="110" height="110" fill="#131c2e"/>
-    <rect x="18" y="34" width="32" height="52" rx="4" fill="#64748b" stroke="#090d16" stroke-width="2.5"/>
-    <rect x="58" y="24" width="34" height="62" rx="4" fill="#94a3b8" stroke="#090d16" stroke-width="2.5"/>
-    <line x1="18" y1="52" x2="50" y2="52" stroke="#1e293b" stroke-width="2.5"/>
-    <line x1="58" y1="46" x2="92" y2="46" stroke="#1e293b" stroke-width="2.5"/>
-    <rect x="14" y="86" width="82" height="8" rx="2" fill="#38bdf8"/>
+    <rect width="110" height="110" fill="#121828"/>
+    <polygon points="18,46 55,26 92,46 92,84 18,84" fill="#475569" stroke="#090d16" stroke-width="2.6"/>
+    <polygon points="18,46 55,26 92,46 55,60" fill="#94a3b8" stroke="#090d16" stroke-width="2.4"/>
+    <rect x="34" y="58" width="42" height="26" fill="#1e293b" stroke="#090d16" stroke-width="2.2"/>
+    <line x1="55" y1="58" x2="55" y2="84" stroke="#facc15" stroke-width="2.4"/>
   </svg>`,
   crystal_storage: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-    <rect width="110" height="110" fill="#17122b"/>
-    <polygon points="55,16 84,36 84,74 55,92 26,74 26,36" fill="#3b0764" stroke="#c084fc" stroke-width="2.5"/>
-    <polygon points="55,28 70,48 55,78 40,48" fill="#a855f7" stroke="#f3e8ff" stroke-width="2"/>
-    <rect x="20" y="86" width="70" height="8" rx="2" fill="#9333ea"/>
+    <rect width="110" height="110" fill="#190e2e"/>
+    <rect x="24" y="24" width="62" height="64" rx="12" fill="#311042" stroke="#c084fc" stroke-width="2.6"/>
+    <polygon points="55,32 70,52 63,78 47,78 40,52" fill="#e879f9" stroke="#090d16" stroke-width="2.2"/>
+    <rect x="20" y="20" width="70" height="10" rx="4" fill="#94a3b8" stroke="#090d16" stroke-width="2"/>
+    <rect x="20" y="82" width="70" height="10" rx="4" fill="#94a3b8" stroke="#090d16" stroke-width="2"/>
   </svg>`,
   fuel_storage: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-    <rect width="110" height="110" fill="#0f2229"/>
-    <ellipse cx="38" cy="56" rx="16" ry="30" fill="#0284c7" stroke="#090d16" stroke-width="2.5"/>
-    <ellipse cx="72" cy="56" rx="16" ry="30" fill="#06b6d4" stroke="#090d16" stroke-width="2.5"/>
-    <rect x="34" y="34" width="42" height="8" rx="2" fill="#e2e8f0" stroke="#090d16" stroke-width="2"/>
-    <rect x="18" y="86" width="74" height="8" rx="2" fill="#22d3ee"/>
+    <rect width="110" height="110" fill="#0d1c2e"/>
+    <rect x="20" y="26" width="30" height="60" rx="8" fill="#0284c7" stroke="#090d16" stroke-width="2.4"/>
+    <rect x="60" y="26" width="30" height="60" rx="8" fill="#06b6d4" stroke="#090d16" stroke-width="2.4"/>
+    <rect x="26" y="42" width="18" height="28" rx="3" fill="#bae6fd"/>
+    <rect x="66" y="42" width="18" height="28" rx="3" fill="#cffafe"/>
+    <rect x="18" y="50" width="74" height="8" fill="#64748b" stroke="#090d16" stroke-width="2"/>
   </svg>`,
   robotics: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-    <rect width="110" height="110" fill="#121a2a"/>
-    <rect x="28" y="24" width="54" height="46" rx="8" fill="#475569" stroke="#090d16" stroke-width="2.5"/>
-    <circle cx="43" cy="44" r="7" fill="#38bdf8" stroke="#090d16" stroke-width="2"/>
-    <circle cx="67" cy="44" r="7" fill="#38bdf8" stroke="#090d16" stroke-width="2"/>
-    <rect x="38" y="58" width="34" height="6" rx="2" fill="#facc15"/>
-    <path d="M22 88 L34 72 L76 72 L88 88 Z" fill="#1e293b" stroke="#090d16" stroke-width="2.5"/>
+    <rect width="110" height="110" fill="#131b2e"/>
+    <rect x="22" y="78" width="66" height="14" rx="4" fill="#475569" stroke="#090d16" stroke-width="2.4"/>
+    <path d="M36 78 L36 48 L64 30 L80 44" fill="none" stroke="#cbd5e1" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M36 78 L36 48 L64 30 L80 44" fill="none" stroke="#090d16" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="36" cy="48" r="7" fill="#facc15" stroke="#090d16" stroke-width="2"/>
+    <circle cx="64" cy="30" r="7" fill="#facc15" stroke="#090d16" stroke-width="2"/>
+    <polygon points="76,40 90,46 82,56" fill="#38bdf8" stroke="#090d16" stroke-width="2"/>
   </svg>`,
   barracks: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-    <rect width="110" height="110" fill="#1c1529"/>
-    <path d="M18 86 L18 42 L55 20 L92 42 L92 86 Z" fill="#334155" stroke="#090d16" stroke-width="2.5"/>
-    <rect x="44" y="54" width="22" height="32" fill="#a855f7" stroke="#090d16" stroke-width="2"/>
-    <rect x="26" y="48" width="12" height="12" fill="#facc15"/>
-    <rect x="72" y="48" width="12" height="12" fill="#facc15"/>
+    <rect width="110" height="110" fill="#17122b"/>
+    <polygon points="14,68 55,44 96,68 55,94" fill="#334155" stroke="#090d16" stroke-width="2.5"/>
+    <polygon points="24,68 55,50 86,68 55,86" fill="#15803d" stroke="#090d16" stroke-width="1.8"/>
+    <rect x="38" y="34" width="34" height="28" rx="4" fill="#cbd5e1" stroke="#090d16" stroke-width="2.4"/>
+    <ellipse cx="55" cy="34" rx="16" ry="10" fill="#7e22ce" stroke="#090d16" stroke-width="2.4"/>
+    <rect x="49" y="46" width="12" height="16" fill="#facc15" stroke="#090d16" stroke-width="1.8"/>
+    <rect x="18" y="48" width="12" height="24" fill="#94a3b8" stroke="#090d16" stroke-width="2"/>
+    <rect x="80" y="48" width="12" height="24" fill="#94a3b8" stroke="#090d16" stroke-width="2"/>
   </svg>`,
   tech_lab: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-    <rect width="110" height="110" fill="#0d1e2c"/>
-    <circle cx="55" cy="46" r="24" fill="#1e3a5f" stroke="#22d3ee" stroke-width="2.5"/>
-    <ellipse cx="55" cy="46" rx="24" ry="9" fill="none" stroke="#a855f7" stroke-width="2"/>
-    <ellipse cx="55" cy="46" rx="9" ry="24" fill="none" stroke="#38bdf8" stroke-width="2"/>
-    <circle cx="55" cy="46" r="6" fill="#facc15"/>
-    <rect x="24" y="78" width="62" height="12" rx="3" fill="#334155" stroke="#090d16" stroke-width="2"/>
+    <rect width="110" height="110" fill="#0c1d2e"/>
+    <path d="M22 76 C22 42 88 42 88 76 Z" fill="#cbd5e1" stroke="#090d16" stroke-width="2.6"/>
+    <rect x="16" y="74" width="78" height="14" rx="4" fill="#475569" stroke="#090d16" stroke-width="2.4"/>
+    <rect x="44" y="58" width="22" height="16" rx="3" fill="#22d3ee" stroke="#090d16" stroke-width="2"/>
+    <circle cx="55" cy="26" r="5" fill="#facc15"/>
+    <ellipse cx="55" cy="26" rx="18" ry="6" transform="rotate(-25 55 26)" fill="none" stroke="#38bdf8" stroke-width="2"/>
+    <ellipse cx="55" cy="26" rx="18" ry="6" transform="rotate(25 55 26)" fill="none" stroke="#c084fc" stroke-width="2"/>
   </svg>`,
   nanite_factory: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-    <rect width="110" height="110" fill="#141326"/>
-    <polygon points="55,14 86,32 86,76 55,94 24,76 24,32" fill="#1e1b4b" stroke="#38bdf8" stroke-width="2.5"/>
-    <circle cx="42" cy="45" r="5" fill="#22d3ee"/>
-    <circle cx="68" cy="45" r="5" fill="#c084fc"/>
-    <circle cx="55" cy="64" r="6" fill="#facc15"/>
-    <line x1="42" y1="45" x2="55" y2="64" stroke="#94a3b8" stroke-width="2"/>
-    <line x1="68" y1="45" x2="55" y2="64" stroke="#94a3b8" stroke-width="2"/>
+    <rect width="110" height="110" fill="#171029"/>
+    <polygon points="55,16 86,34 86,70 55,88 24,70 24,34" fill="#1e293b" stroke="#c084fc" stroke-width="2.6"/>
+    <polygon points="55,28 74,39 74,63 55,74 36,63 36,39" fill="#7e22ce" stroke="#090d16" stroke-width="2"/>
+    <circle cx="55" cy="51" r="10" fill="#38bdf8" stroke="#090d16" stroke-width="2"/>
   </svg>`,
   imperial_dome: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-    <rect width="110" height="110" fill="#0c192c"/>
-    <path d="M16 82 A39 39 0 0 1 94 82 Z" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="3"/>
-    <path d="M26 82 A29 29 0 0 1 84 82 Z" fill="none" stroke="#bae6fd" stroke-width="1.5" stroke-dasharray="5 4"/>
-    <rect x="14" y="82" width="82" height="12" rx="3" fill="#1e293b" stroke="#090d16" stroke-width="2.5"/>
+    <rect width="110" height="110" fill="#1b0e2e"/>
+    <ellipse cx="55" cy="84" rx="46" ry="12" fill="#475569" stroke="#090d16" stroke-width="2.2"/>
+    <path d="M14 82 C14 26 96 26 96 82 Z" fill="#a855f7" fill-opacity="0.34" stroke="#e879f9" stroke-width="2.8"/>
+    <path d="M30 82 C30 38 80 38 80 82 M55 28 L55 82 M20 62 L90 62" fill="none" stroke="#f5d0fe" stroke-width="1.6" opacity="0.8"/>
   </svg>`,
   iron_dome: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-    <rect width="110" height="110" fill="#1f1418"/>
-    <rect x="22" y="42" width="66" height="46" rx="5" fill="#475569" stroke="#090d16" stroke-width="2.5"/>
-    <rect x="34" y="20" width="12" height="24" rx="4" fill="#e2e8f0" stroke="#090d16" stroke-width="2"/>
-    <rect x="64" y="20" width="12" height="24" rx="4" fill="#e2e8f0" stroke="#090d16" stroke-width="2"/>
-    <polygon points="34,20 40,10 46,20" fill="#ef4444"/>
-    <polygon points="64,20 70,10 76,20" fill="#ef4444"/>
+    <rect width="110" height="110" fill="#0d1729"/>
+    <ellipse cx="55" cy="84" rx="46" ry="12" fill="#475569" stroke="#090d16" stroke-width="2.2"/>
+    <path d="M16 82 C16 32 94 32 94 82 Z" fill="#38bdf8" fill-opacity="0.28" stroke="#7dd3fc" stroke-width="2.6"/>
+    <path d="M32 82 C32 42 78 42 78 82 M55 34 L55 82 M22 64 L88 64" fill="none" stroke="#bae6fd" stroke-width="1.5" opacity="0.75"/>
   </svg>`,
   reactor: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-    <rect width="110" height="110" fill="#170d29"/>
-    <!-- Núcleo de Ki / Reator da Nave de Freeza -->
-    <circle cx="55" cy="55" r="34" fill="#3b0764" stroke="#090d16" stroke-width="3"/>
-    <circle cx="55" cy="55" r="24" fill="#9333ea" stroke="#e879f9" stroke-width="2.5"/>
-    <circle cx="55" cy="55" r="13" fill="#fef08a" stroke="#090d16" stroke-width="2"/>
-    <path d="M55 12 L59 24 M55 86 L59 98 M12 55 L24 59 M86 55 L98 59" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
+    <rect width="110" height="110" fill="#180d2e"/>
+    <path d="M22 30 L42 46 M88 30 L68 46 M22 80 L42 64 M88 80 L68 64" stroke="#94a3b8" stroke-width="7" stroke-linecap="round"/>
+    <path d="M22 30 L42 46 M88 30 L68 46 M22 80 L42 64 M88 80 L68 64" stroke="#a855f7" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="55" cy="55" r="24" fill="#a855f7" opacity="0.35"/>
+    <circle cx="55" cy="55" r="16" fill="#facc15" stroke="#090d16" stroke-width="2.5"/>
+    <circle cx="55" cy="55" r="8" fill="#ffffff"/>
+    <polyline points="55,16 50,30 60,34 55,42" fill="none" stroke="#fef08a" stroke-width="2.2"/>
+    <polyline points="55,94 60,80 50,76 55,68" fill="none" stroke="#fef08a" stroke-width="2.2"/>
   </svg>`,
 
   // === INSTALAÇÕES ===
@@ -489,13 +509,12 @@ const UNIT_ART_SVGS = {
   </svg>`,
 
   small_cargo: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-    <rect width="110" height="110" fill="#0c172b"/>
-    <!-- Cápsula Espacial Saiyajin / Força Freeza (Attack Ball) -->
-    <circle cx="55" cy="54" r="29" fill="#f8fafc" stroke="#090d16" stroke-width="3"/>
-    <path d="M27 54 Q55 66 83 54" fill="none" stroke="#64748b" stroke-width="2.5"/>
-    <circle cx="55" cy="51" r="14" fill="#ef4444" stroke="#090d16" stroke-width="2.2"/>
-    <ellipse cx="50" cy="46" rx="5" ry="3" fill="#fca5a5"/>
-    <ellipse cx="55" cy="86" rx="18" ry="4" fill="#22d3ee"/>
+    <rect width="110" height="110" fill="#10182b"/>
+    <circle cx="55" cy="55" r="34" fill="#f8fafc" stroke="#090d16" stroke-width="2.8"/>
+    <path d="M22 48 Q55 36 88 48" fill="none" stroke="#94a3b8" stroke-width="2.4"/>
+    <path d="M22 62 Q55 74 88 62" fill="none" stroke="#94a3b8" stroke-width="2.4"/>
+    <circle cx="48" cy="55" r="14" fill="#dc2626" stroke="#090d16" stroke-width="2.5"/>
+    <ellipse cx="44" cy="50" rx="5" ry="3" transform="rotate(-25 44 50)" fill="#fecaca"/>
   </svg>`,
 
   large_cargo: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
@@ -548,33 +567,76 @@ const UNIT_ART_SVGS = {
   </svg>`,
 
   imperial_ark: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-    <rect width="110" height="110" fill="#180e29"/>
-    <!-- Nave-Mãe Suprema do Imperador Freeza -->
-    <ellipse cx="55" cy="54" rx="46" ry="19" fill="#f8fafc" stroke="#090d16" stroke-width="3"/>
-    <ellipse cx="55" cy="39" rx="25" ry="12" fill="#7e22ce" stroke="#090d16" stroke-width="2.5"/>
-    <polygon points="22,58 14,82 32,62" fill="#94a3b8" stroke="#090d16" stroke-width="2.2"/>
-    <polygon points="88,58 96,82 78,62" fill="#94a3b8" stroke="#090d16" stroke-width="2.2"/>
-    <polygon points="55,62 48,86 62,86" fill="#64748b" stroke="#090d16" stroke-width="2.2"/>
-    <ellipse cx="55" cy="54" rx="40" ry="4" fill="#22d3ee"/>
+    <rect width="110" height="110" fill="#140e26"/>
+    <polygon points="10,66 56,30 100,48 88,72 34,82" fill="#cbd5e1" stroke="#090d16" stroke-width="2.6"/>
+    <polygon points="26,58 56,36 92,48 76,62" fill="#94a3b8" stroke="#090d16" stroke-width="2"/>
+    <polygon points="48,36 64,26 74,34 56,42" fill="#7e22ce" stroke="#090d16" stroke-width="2"/>
+    <line x1="22" y1="68" x2="84" y2="56" stroke="#a855f7" stroke-width="3"/>
+    <rect x="44" y="64" width="12" height="8" fill="#38bdf8" stroke="#090d16" stroke-width="1.5"/>
+    <rect x="62" y="60" width="12" height="8" fill="#38bdf8" stroke="#090d16" stroke-width="1.5"/>
   </svg>`,
 
   // === TECNOLOGIAS / PESQUISA IMPERIAL ===
-  energy_tech: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="6" fill="#0d1c30"/><polygon points="52,12 28,52 46,52 40,84 68,42 50,42" fill="#facc15" stroke="#090d16" stroke-width="2.5"/></svg>`,
+  energy_tech: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
+    <rect width="110" height="110" fill="#13102b"/>
+    <circle cx="55" cy="55" r="28" fill="#38bdf8" opacity="0.22"/>
+    <ellipse cx="55" cy="55" rx="38" ry="14" transform="rotate(-30 55 55)" fill="none" stroke="#38bdf8" stroke-width="2.2"/>
+    <ellipse cx="55" cy="55" rx="38" ry="14" transform="rotate(30 55 55)" fill="none" stroke="#c084fc" stroke-width="2.2"/>
+    <circle cx="55" cy="55" r="13" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>
+    <circle cx="55" cy="55" r="6" fill="#ffffff"/>
+  </svg>`,
   laser_tech: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="6" fill="#240f26"/><line x1="16" y1="76" x2="80" y2="20" stroke="#ef4444" stroke-width="6" stroke-linecap="round"/><line x1="16" y1="76" x2="80" y2="20" stroke="#fef08a" stroke-width="2"/><circle cx="80" cy="20" r="8" fill="#f87171"/></svg>`,
   ion_tech: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="6" fill="#0c1e33"/><circle cx="48" cy="48" r="26" fill="none" stroke="#38bdf8" stroke-width="4" stroke-dasharray="10 6"/><circle cx="48" cy="48" r="14" fill="#0284c7" stroke="#bae6fd" stroke-width="2"/></svg>`,
   hyperspace_tech: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="6" fill="#170f2e"/><ellipse cx="48" cy="48" rx="34" ry="14" transform="rotate(-25 48 48)" fill="none" stroke="#c084fc" stroke-width="3"/><ellipse cx="48" cy="48" rx="34" ry="14" transform="rotate(25 48 48)" fill="none" stroke="#38bdf8" stroke-width="3"/><circle cx="48" cy="48" r="9" fill="#facc15"/></svg>`,
   plasma_tech: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="6" fill="#261124"/><circle cx="48" cy="48" r="24" fill="#ef4444" stroke="#090d16" stroke-width="2.5"/><circle cx="48" cy="48" r="14" fill="#f97316"/><circle cx="48" cy="48" r="6" fill="#fef08a"/></svg>`,
   combustion_drive: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="6" fill="#131c2e"/><rect x="34" y="18" width="28" height="42" rx="12" fill="#e2e8f0" stroke="#090d16" stroke-width="2.5"/><polygon points="38,60 58,60 48,84" fill="#f97316"/></svg>`,
   impulse_drive: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="6" fill="#0f2229"/><ellipse cx="48" cy="40" rx="28" ry="14" fill="#94a3b8" stroke="#090d16" stroke-width="2.5"/><polygon points="32,52 64,52 48,82" fill="#22d3ee"/></svg>`,
-  hyperspace_drive: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="6" fill="#181030"/><polygon points="48,14 68,54 48,46 28,54" fill="#38bdf8" stroke="#090d16" stroke-width="2.5"/><polygon points="36,54 60,54 48,84" fill="#a855f7"/></svg>`,
-  espionage_tech: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="6" fill="#0d211d"/><rect x="20" y="30" width="56" height="36" rx="8" fill="#10b981" fill-opacity="0.35" stroke="#34d399" stroke-width="3"/><circle cx="48" cy="48" r="10" fill="none" stroke="#fef08a" stroke-width="2"/></svg>`,
+  hyperspace_drive: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
+    <rect width="110" height="110" fill="#13112b"/>
+    <polygon points="22,88 32,64 46,78" fill="#38bdf8"/>
+    <polygon points="28,82 35,68 42,75" fill="#fef08a"/>
+    <g transform="rotate(-45 58 52)">
+      <path d="M36 42 L74 42 Q90 52 74 62 L36 62 Z" fill="#cbd5e1" stroke="#090d16" stroke-width="2.6"/>
+      <path d="M72 42 Q90 52 72 62 Z" fill="#7e22ce" stroke="#090d16" stroke-width="2.2"/>
+      <circle cx="62" cy="52" r="5" fill="#22d3ee" stroke="#090d16" stroke-width="1.8"/>
+    </g>
+  </svg>`,
+  espionage_tech: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
+    <rect width="110" height="110" fill="#0b1726"/>
+    <polygon points="50,55 14,34 14,78" fill="#ef4444" opacity="0.32"/>
+    <circle cx="62" cy="55" r="24" fill="#e2e8f0" stroke="#090d16" stroke-width="2.6"/>
+    <circle cx="52" cy="55" r="10" fill="#dc2626" stroke="#090d16" stroke-width="2.2"/>
+    <circle cx="49" cy="52" r="3" fill="#fecaca"/>
+    <line x1="76" y1="36" x2="94" y2="20" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="94" cy="20" r="3.5" fill="#38bdf8"/>
+  </svg>`,
   computer_tech: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="6" fill="#101b2d"/><rect x="22" y="22" width="52" height="38" rx="4" fill="#1e293b" stroke="#38bdf8" stroke-width="2.5"/><line x1="30" y1="34" x2="66" y2="34" stroke="#22d3ee" stroke-width="2.5"/><line x1="30" y1="44" x2="54" y2="44" stroke="#a855f7" stroke-width="2.5"/><rect x="34" y="66" width="28" height="8" rx="2" fill="#64748b"/></svg>`,
   astrophysics: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="6" fill="#0b1326"/><circle cx="48" cy="48" r="18" fill="#a855f7" stroke="#f3e8ff" stroke-width="2"/><ellipse cx="48" cy="48" rx="36" ry="10" transform="rotate(-18 48 48)" fill="none" stroke="#facc15" stroke-width="2.5"/></svg>`,
   intergalactic_network: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="6" fill="#13162c"/><circle cx="48" cy="24" r="7" fill="#38bdf8"/><circle cx="24" cy="68" r="7" fill="#c084fc"/><circle cx="72" cy="68" r="7" fill="#facc15"/><line x1="48" y1="24" x2="24" y2="68" stroke="#94a3b8" stroke-width="2.5"/><line x1="48" y1="24" x2="72" y2="68" stroke="#94a3b8" stroke-width="2.5"/><line x1="24" y1="68" x2="72" y2="68" stroke="#94a3b8" stroke-width="2.5"/></svg>`,
   graviton_tech: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="6" fill="#180a24"/><circle cx="48" cy="48" r="26" fill="#090d16" stroke="#c084fc" stroke-width="3"/><circle cx="48" cy="48" r="16" fill="none" stroke="#facc15" stroke-width="2" stroke-dasharray="4 3"/></svg>`,
-  weapons_tech: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="6" fill="#261018"/><line x1="22" y1="74" x2="74" y2="22" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/><line x1="74" y1="74" x2="22" y2="22" stroke="#ef4444" stroke-width="5" stroke-linecap="round"/></svg>`,
-  shielding_tech: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="6" fill="#0c1c2e"/><path d="M48 16 L76 28 L76 52 C76 68 62 78 48 84 C34 78 20 68 20 52 L20 28 Z" fill="#0284c7" fill-opacity="0.45" stroke="#38bdf8" stroke-width="3"/></svg>`,
-  armour_tech: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="96" rx="6" fill="#1b202c"/><rect x="24" y="22" width="48" height="52" rx="8" fill="#64748b" stroke="#090d16" stroke-width="2.5"/><line x1="24" y1="42" x2="72" y2="42" stroke="#facc15" stroke-width="3"/><line x1="48" y1="22" x2="48" y2="74" stroke="#334155" stroke-width="2.5"/></svg>`,
+  weapons_tech: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
+    <rect width="110" height="110" fill="#240e1d"/>
+    <circle cx="55" cy="55" r="34" fill="#ef4444" fill-opacity="0.15" stroke="#f87171" stroke-width="2.6"/>
+    <circle cx="55" cy="55" r="20" fill="none" stroke="#ef4444" stroke-width="2.2" stroke-dasharray="6 4"/>
+    <circle cx="55" cy="55" r="6" fill="#fef08a" stroke="#dc2626" stroke-width="2"/>
+    <line x1="12" y1="55" x2="98" y2="55" stroke="#f87171" stroke-width="2.2"/>
+    <line x1="55" y1="12" x2="55" y2="98" stroke="#f87171" stroke-width="2.2"/>
+  </svg>`,
+  shielding_tech: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
+    <rect width="110" height="110" fill="#0e172e"/>
+    <circle cx="55" cy="55" r="38" fill="#a855f7" fill-opacity="0.22" stroke="#38bdf8" stroke-width="3"/>
+    <circle cx="55" cy="55" r="30" fill="none" stroke="#e879f9" stroke-width="1.8" stroke-dasharray="8 5"/>
+    <polygon points="28,58 55,44 82,58 55,66" fill="#cbd5e1" stroke="#090d16" stroke-width="2.2"/>
+    <ellipse cx="55" cy="48" rx="12" ry="5" fill="#7e22ce" stroke="#090d16" stroke-width="1.8"/>
+  </svg>`,
+  armour_tech: `<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
+    <rect width="110" height="110" fill="#171926"/>
+    <polygon points="18,30 42,26 42,46 16,44" fill="#d97706" stroke="#090d16" stroke-width="2.5"/>
+    <polygon points="92,30 68,26 68,46 94,44" fill="#d97706" stroke="#090d16" stroke-width="2.5"/>
+    <path d="M32 28 L78 28 L74 84 L36 84 Z" fill="#1e293b" stroke="#090d16" stroke-width="2.6"/>
+    <rect x="38" y="34" width="34" height="26" rx="4" fill="#f8fafc" stroke="#090d16" stroke-width="2.2"/>
+    <rect x="40" y="64" width="30" height="14" rx="3" fill="#eab308" stroke="#090d16" stroke-width="2"/>
+  </svg>`,
   mining: `<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
     <rect width="96" height="96" rx="6" fill="#0d1c30"/>
     <line x1="48" y1="14" x2="48" y2="74" stroke="#22d3ee" stroke-width="6"/>
@@ -644,6 +706,8 @@ const PLANET_ART_SVGS = {
   </svg>`
 };
 
+UNIT_ART_SVGS.elite_soldiers = UNIT_ART_SVGS.veterans;
+UNIT_ART_SVGS.imperial_base = UNIT_ART_SVGS.barracks;
 function getUnitArtSvg(id) {
   return UNIT_ART_SVGS[id] || UNIT_ART_SVGS.grunts;
 }

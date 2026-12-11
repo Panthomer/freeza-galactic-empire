@@ -231,7 +231,7 @@ function dashboardPage() {
       </div>
     </div>
 
-        <div class="footer-note">Versão 13.0 · Central de Operações Imperiais (Espionagem, Campanhas Táticas, Pacificação &amp; Comércio).</div>
+        <div class="footer-note">Versão 13.5 · Central de Operações Imperiais (Espionagem, Campanhas Táticas, Pacificação &amp; Comércio).</div>
   `;
 }
 

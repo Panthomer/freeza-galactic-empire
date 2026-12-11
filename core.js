@@ -246,10 +246,10 @@ function renderResources() {
 
   const topbarEl = document.getElementById('ogx-topbar');
   if (topbarEl) {
-    const miniMetalSvg = `<svg viewBox="0 0 24 24"><polygon points="3,18 7,10 14,10 10,18" fill="#cbd5e1" stroke="#090d16" stroke-width="1.5"/><polygon points="10,18 14,10 21,10 17,18" fill="#94a3b8" stroke="#090d16" stroke-width="1.5"/><polygon points="7,12 11,5 18,5 14,12" fill="#f8fafc" stroke="#090d16" stroke-width="1.5"/></svg>`;
-    const miniCrystalSvg = `<svg viewBox="0 0 24 24"><polygon points="12,2 19,9 15,21 9,21 5,9" fill="#38bdf8" stroke="#090d16" stroke-width="1.5"/><polygon points="12,2 12,21 9,21 5,9" fill="#bae6fd"/></svg>`;
-    const miniFuelSvg = `<svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="15" rx="2" fill="#ef4444" stroke="#090d16" stroke-width="1.5"/><rect x="9" y="3" width="6" height="3" fill="#cbd5e1"/><rect x="9" y="10" width="6" height="6" fill="#fef08a"/></svg>`;
-    const miniEnergySvg = `<svg viewBox="0 0 24 24"><polygon points="14,2 5,13 11,13 9,22 19,10 13,10" fill="#facc15" stroke="#090d16" stroke-width="1.4"/></svg>`;
+    const miniMetalSvg = `<svg viewBox="0 0 28 28"><polygon points="4,22 7,12 15,10 17,20" fill="#cbd5e1" stroke="#090d16" stroke-width="1.6"/><polygon points="14,22 17,9 24,11 23,21" fill="#64748b" stroke="#090d16" stroke-width="1.6"/><polygon points="9,14 14,5 21,8 17,16" fill="#f8fafc" stroke="#090d16" stroke-width="1.6"/><polygon points="13,11 15,7 17,11 15,14" fill="#a855f7"/></svg>`;
+    const miniCrystalSvg = `<svg viewBox="0 0 28 28"><polygon points="14,2 22,10 18,25 10,25 6,10" fill="#c084fc" stroke="#090d16" stroke-width="1.6"/><polygon points="14,2 14,25 10,25 6,10" fill="#f3e8ff" opacity="0.65"/></svg>`;
+    const miniFuelSvg = `<svg viewBox="0 0 28 28"><rect x="7" y="4" width="14" height="20" rx="3" fill="#334155" stroke="#090d16" stroke-width="1.6"/><rect x="9" y="7" width="10" height="14" rx="2" fill="#06b6d4"/><ellipse cx="14" cy="14" rx="3" ry="5" fill="#cffafe"/></svg>`;
+    const miniEnergySvg = `<svg viewBox="0 0 28 28"><circle cx="14" cy="14" r="9" fill="#a855f7" opacity="0.35"/><circle cx="14" cy="14" r="5" fill="#facc15" stroke="#090d16" stroke-width="1.4"/><line x1="4" y1="4" x2="10" y2="10" stroke="#fef08a" stroke-width="2"/><line x1="24" y1="4" x2="18" y2="10" stroke="#fef08a" stroke-width="2"/><line x1="4" y1="24" x2="10" y2="18" stroke="#fef08a" stroke-width="2"/><line x1="24" y1="24" x2="18" y2="18" stroke="#fef08a" stroke-width="2"/></svg>`;
     const purpleCrystalSvg = `<svg viewBox="0 0 36 36"><polygon points="18,3 29,13 24,32 12,32 7,13" fill="#a855f7" stroke="#090d16" stroke-width="2"/><polygon points="18,3 18,32 12,32 7,13" fill="#d8b4fe"/><polygon points="18,8 23,15 18,27 13,15" fill="#f3e8ff" opacity="0.65"/></svg>`;
 
     topbarEl.innerHTML = `
